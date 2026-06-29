@@ -14,7 +14,7 @@ public class Menu {
         System.out.println("--- MENU PIZZERIA ---");
         System.out.println("PIZZE:");
         for (Pizza p : pizze) System.out.println(p.getName() + " | Cal: " + p.getCalories() + " | €" + p.getPrice());
-        System.out.println("DRINKS:");
+        System.out.println("BEVANDE:");
         for (Drink d : drinks) System.out.println(d.getName() + " | Cal: " + d.getCalories() + " | €" + d.getPrice());
     }
 }

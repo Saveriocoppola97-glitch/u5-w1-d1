@@ -15,7 +15,8 @@ public class Pizza implements MenuItem {
         this.calories = calories;
     }
 
-    public void addTopping(String topping) { toppings.add(topping); }
+    public void addTopping(String topping) {
+        toppings.add(topping); }
 
     @Override
     public String getName() {
@@ -30,5 +31,15 @@ public class Pizza implements MenuItem {
     @Override
     public int getCalories() {
         return calories;
+    }
+
+    @Override
+    public String toString() {
+        return "Pizza{" +
+                "name='" + name + '\'' +
+                ", price=" + price +
+                ", calories=" + calories +
+                ", toppings=" + toppings +
+                '}';
     }
 }

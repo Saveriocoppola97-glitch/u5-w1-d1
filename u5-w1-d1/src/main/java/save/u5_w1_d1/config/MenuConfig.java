@@ -8,13 +8,18 @@ import org.springframework.context.annotation.Configuration;
 public class MenuConfig {
 
     @Bean
-    public Pizza margherita() { return new Pizza("Pizza Margherita", 4.99, 1000); }
+    public Pizza margherita() { return new Pizza("Pizza Margherita", 5.00, 1000); }
 
     @Bean
     public Pizza hawaian() {
-        Pizza p = new Pizza("Hawaian Pizza", 6.00, 1100);
+        Pizza p = new Pizza("Hawaian", 6.00, 1100);
         p.addTopping("Prosciutto");
         p.addTopping("Ananas");
+        return p;
+    }
+    public Pizza bufala() {
+        Pizza p = new Pizza("Margherita", 8.00, 900);
+        p.addTopping("Mozzarella di Bufala");
         return p;
     }
 
@@ -30,6 +35,7 @@ public class MenuConfig {
         Menu menu = new Menu();
         menu.addPizza(margherita());
         menu.addPizza(hawaian());
+        menu.addPizza(bufala());
         menu.addDrink(lemonade());
         menu.addDrink(sprite());
         return menu;

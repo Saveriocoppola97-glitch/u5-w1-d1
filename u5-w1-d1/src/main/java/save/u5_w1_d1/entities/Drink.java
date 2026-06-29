@@ -25,4 +25,13 @@ public class Drink implements MenuItem {
     public int getCalories() {
         return calories;
     }
+
+    @Override
+    public String toString() {
+        return "Drink{" +
+                "name='" + name + '\'' +
+                ", price=" + price +
+                ", calories=" + calories +
+                '}';
+    }
 }
