@@ -8,10 +8,10 @@ import org.springframework.context.annotation.AnnotationConfigApplicationContext
 @SpringBootApplication
 public class U5W1D1Application {
 	public static void main(String[] args) {
-		AnnotationConfigApplicationContext ctx = new AnnotationConfigApplicationContext(MenuConfig.class);
+		AnnotationConfigApplicationContext context = new AnnotationConfigApplicationContext(MenuConfig.class);
 
-		Menu menu = (Menu) ctx.getBean("menu");
+		Menu menu = (Menu) context.getBean("menu");
 		menu.printMenu();
-		ctx.close();
+		context.close();
 	}
 }

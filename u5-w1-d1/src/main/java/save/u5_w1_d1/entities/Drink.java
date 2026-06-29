@@ -11,7 +11,18 @@ public class Drink implements MenuItem {
         this.calories = calories;
     }
 
-    public String getName() { return name; }
-    public double getPrice() { return price; }
-    public int getCalories() { return calories; }
+    @Override
+    public String getName() {
+        return name;
+    }
+
+    @Override
+    public double getPrice() {
+        return price;
+    }
+
+    @Override
+    public int getCalories() {
+        return calories;
+    }
 }
