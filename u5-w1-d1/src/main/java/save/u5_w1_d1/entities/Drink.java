@@ -1,9 +1,9 @@
 package save.u5_w1_d1.entities;
 
 public class Drink implements MenuItem {
-    private String name;
-    private double price;
-    private int calories;
+    private final String name;
+    private final double price;
+    private final int calories;
 
     public Drink(String name, double price, int calories) {
         this.name = name;

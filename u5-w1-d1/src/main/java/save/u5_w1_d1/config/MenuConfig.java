@@ -19,7 +19,11 @@ public class MenuConfig {
     }
 
     @Bean
-    public Drink lemonade() { return new Drink("Coca-cola", 1.00, 150); }
+    public Drink lemonade() {
+        return new Drink("Coca-cola", 1.00, 150); }
+    public Drink sprite() {
+        return new Drink("Sprite",1.50,200);
+    }
 
     @Bean
     public Menu menu() {
@@ -27,6 +31,7 @@ public class MenuConfig {
         menu.addPizza(margherita());
         menu.addPizza(hawaian());
         menu.addDrink(lemonade());
+        menu.addDrink(sprite());
         return menu;
     }
 }
